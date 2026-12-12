@@ -148,11 +148,14 @@
 # python:3.12-bookworm
 # hermes v0.23.1 升级 2026-11-14
 # nousresearch/hermes-agent:v0.23.1  # 2026-11-14 已同步
-# openclaw 2026.11.3 升级 2026-11-14
-openclaw/openclaw:2026.11.3
+# openclaw 2026.11.3 升级 2026-11-14（已同步）
+# openclaw/openclaw:2026.11.3
 
-# sing-box 1.14.4 升级 2026-11-19（修复 Hysteria2 兼容性）
-ghcr.io/sagernet/sing-box:v1.14.4
+# openclaw 2026.12.9 升级 2026-12-12
+openclaw/openclaw:2026.12.9
 
-# Clash Meta (mihomo) 部署 2026-11-19
-metacubex/mihomo:latest
+# sing-box 1.14.4 升级 2026-11-19（修复 Hysteria2 兼容性，已同步）
+# ghcr.io/sagernet/sing-box:v1.14.4
+
+# Clash Meta (mihomo) 部署 2026-11-19（已同步）
+# metacubex/mihomo:latest
