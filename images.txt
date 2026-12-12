@@ -151,8 +151,8 @@
 # openclaw 2026.11.3 升级 2026-11-14（已同步）
 # openclaw/openclaw:2026.11.3
 
-# openclaw 2026.12.9 升级 2026-12-12
-openclaw/openclaw:2026.12.9
+# openclaw 2026.12.9 升级 2026-12-12（已同步）
+# openclaw/openclaw:2026.12.9
 
 # sing-box 1.14.4 升级 2026-11-19（修复 Hysteria2 兼容性，已同步）
 # ghcr.io/sagernet/sing-box:v1.14.4
