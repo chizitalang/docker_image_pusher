@@ -149,8 +149,8 @@
 # hermes v0.23.1 升级 2026-11-14
 # nousresearch/hermes-agent:v0.23.1  # 2026-11-14 已同步
 
-# hermes v1.0.2 升级 2026-12-12
-nousresearch/hermes-agent:v1.0.2
+# hermes v1.0.2 升级 2026-12-12（已同步）
+# nousresearch/hermes-agent:v1.0.2
 # openclaw 2026.11.3 升级 2026-11-14（已同步）
 # openclaw/openclaw:2026.11.3
 
